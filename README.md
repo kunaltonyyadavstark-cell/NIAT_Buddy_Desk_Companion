@@ -186,6 +186,27 @@ Use the phone page to synchronize the time, or configure valid home Wi-Fi creden
 
 For changes, please keep the `.ino` sketch and `MochiAnimations.h` together. Test compilation with the ESP32 board package and the Huge APP partition before submitting a change. Include the board model, library versions, compile result, and hardware test notes in bug reports.
 
+## 📸 Project Media & Demonstrations
+
+Explore the complete development and working demonstrations of NIAT Buddy.
+
+| Resource | Description |
+|---|---|
+| 📷 Prototype Images | Actual photographs of the NIAT Buddy hardware and enclosure |
+| 🎥 Working Videos | Videos demonstrating animations, touch interactions, clock and alarms |
+| 🚀 Project Demo | Complete demonstration of NIAT Buddy and the Mochi Jump game |
+| 🔌 Hardware & Circuit | Wiring, electronics connections and hardware development |
+
+**Google Drive:** [View All Project Photos & Videos](https://drive.google.com/file/d/1DIx1S5Aiel_oy2ifbI0c5DzMf2QI_av4/view?usp=drivesdk)
+
+### Project Highlights
+- Hardware prototype and assembly
+- OLED animations and Mochi expressions
+- Touch-based interactions
+- Clock and alarm functionality
+- Mochi Jump mini-game
+- Final working demonstration
+
 ## Credits
 
 - Project: **NIAT Buddy – Desk Companion**
