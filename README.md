@@ -8,13 +8,13 @@ An ESP32-based interactive desktop companion featuring animated Mochi-style expr
 
 ```text
 NIAT_Buddy_Mochi_Jump/
-├── NIAT_Buddy_Mochi_Jump.ino   # Main ESP32 Arduino sketch
+├── NIAT_Buddy_Desk_Companion.ino   # Main ESP32 Arduino sketch
 ├── MochiAnimations.h           # Monochrome OLED animation frames in flash
 ├── README.md                   # Project documentation
 └── .gitignore                  # Ignore generated/local Arduino files
 ```
 
-Keep `NIAT_Buddy_Mochi_Jump.ino` and `MochiAnimations.h` in the same folder. The Arduino IDE sketch folder should have the same name as the `.ino` file.
+Keep `NIAT_Buddy_Desk_Companion.ino` and `MochiAnimations.h` in the same folder. The Arduino IDE sketch folder should have the same name as the `.ino` file.
 
 ## Features
 
@@ -75,7 +75,7 @@ The sketch also uses ESP32-core libraries: `WiFi`, `WebServer`, `Preferences`, `
 ## Arduino IDE setup and upload
 
 1. Download or clone this repository.
-2. Open `NIAT_Buddy_Mochi_Jump/NIAT_Buddy_Mochi_Jump.ino` in Arduino IDE.
+2. Open `NIAT_Buddy_Desk_Companion/NIAT_Buddy_Desk_Companion.ino` in Arduino IDE.
 3. Confirm `MochiAnimations.h` remains in the same sketch folder.
 4. Install **Adafruit GFX Library** and **Adafruit SSD1306** from Library Manager.
 5. Connect the ESP32 using a USB data cable.
