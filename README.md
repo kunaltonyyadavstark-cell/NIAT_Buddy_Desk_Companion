@@ -1,4 +1,4 @@
-# NIAT Buddy – Desktop Companion
+# NIAT Buddy – Desk Companion
 
 An ESP32-based interactive desktop companion featuring animated Mochi-style expressions, touch interaction, a clock, alarms, sound and light feedback, motivational quotes, and a small OLED platform-jumping game.
 
@@ -7,7 +7,7 @@ An ESP32-based interactive desktop companion featuring animated Mochi-style expr
 ## Contents
 
 ```text
-NIAT_Buddy_Mochi_Jump/
+NIAT_Buddy_Desk_Companion/
 ├── NIAT_Buddy_Desk_Companion.ino   # Main ESP32 Arduino sketch
 ├── MochiAnimations.h           # Monochrome OLED animation frames in flash
 ├── README.md                   # Project documentation
@@ -188,7 +188,7 @@ For changes, please keep the `.ino` sketch and `MochiAnimations.h` together. Tes
 
 ## Credits
 
-- Project: **NIAT Buddy – Mochi Jump**
+- Project: **NIAT Buddy – Desk Companion**
 - Platform: ESP32 / Arduino framework
 - Display libraries: Adafruit GFX and Adafruit SSD1306
 - Mochi animation artwork: Dasai (rights remain with the original owner)
