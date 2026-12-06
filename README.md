@@ -197,8 +197,9 @@ Explore the complete development and working demonstrations of NIAT Buddy.
 | 🚀 Project Demo | Complete demonstration of NIAT Buddy and the Mochi Jump game |
 | 🔌 Hardware & Circuit | Wiring, electronics connections and hardware development |
 
-**Google Drive:** [View All Project Photos & Videos](https://drive.google.com/file/d/1DIx1S5Aiel_oy2ifbI0c5DzMf2QI_av4/view?usp=drivesdk)
-
+**Google Drive:** [View All Project Photos](https://drive.google.com/file/d/1DIx1S5Aiel_oy2ifbI0c5DzMf2QI_av4/view?usp=drivesdk)
+**Google Drive:** [View All Project Videos](https://drive.google.com/drive/folders/1zEUWypihMtALnWNpJ3I2ThL1a_esuQr_?usp=sharing)
+**Google Drive:** [View All Project 3D files](https://drive.google.com/drive/folders/1OsaP_GMUpyqTs5Sy_KlvA9kFrrGJ253y?usp=drive_link)
 ### Project Highlights
 - Hardware prototype and assembly
 - OLED animations and Mochi expressions
